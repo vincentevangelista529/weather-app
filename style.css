@@ -1,0 +1,119 @@
+:root {
+  --background:      #0F1B2D;  /* deep night sky blue */
+  --surface:         #1A2E4A;  /* lighter navy for cards */
+  --surface-hover:   #243D5E;  /* hover state */
+  --primary:         #F6C90E;  /* sun yellow */
+  --primary-hover:   #D4AC0D;  /* darker yellow on hover */
+  --accent:          #4A9EE0;  /* sky blue */
+  --text-primary:    #F0F4F8;  /* clean white */
+  --text-secondary:  #8AAFC7;  /* muted blue-grey */
+  --text-muted:      #4A6A8A;  /* very muted */
+  --color-border:    #2A4A6A;  /* subtle border */
+  --border-active:   #F6C90E;  /* gold yellow active */
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  justify-content: center;
+}
+
+h1 {
+  color: var(--primary);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 50px;
+}
+input {
+  width: 300px;
+  padding: 6px;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  outline: none;
+  color: var(--text-primary);
+  background-color: var(--surface);
+  height: 50px;
+}
+
+input:focus {
+  border: 1px solid var(--border-active);
+}
+
+button {
+  background-color: var(--accent);
+  color: var(--text-primary);
+  padding: 6px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  height: 50px;
+}
+
+
+#wResult {
+  background-color: var(--surface);
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  min-width: 300px;
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#wResult h2 {
+  color: var(--primary);
+}
+#wResult p {
+  font-size: 24px;
+  color: var(--text-primary);
+}
+
+#wResult p span {
+  color: var(--text-secondary);
+}
+
+#wResult h2 span {
+  color: var(--text-secondary);
+}
+
+#overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: none;
+}
+
+#search-container {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+#close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  color: var(--text-primary);
+  cursor: pointer;
+  border: none;
+}
